@@ -1,0 +1,11 @@
+{
+  "name": "cube-task",
+  "version": "1.0.0",
+  "description": "Тестовое задание с двумерным массивом",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
